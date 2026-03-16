@@ -1,0 +1,45 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="8TV.my@SD" tvg-name="8TV" group-title="Malaysia",8TV
+https://tonton-live-switch-ssar.akamaized.net/stream-8tv/master.m3u8?bpkio_serviceid=6c0958d82a830a02ca0936d9cfab8311
+
+#EXTINF:-1 tvg-id="NTV7.my@SD" tvg-name="NTV7" group-title="Malaysia",NTV7
+https://tonton-live-switch-ssar.akamaized.net/stream-ntv7/master.m3u8?bpkio_serviceid=6c0958d82a830a02ca0936d9cfab8311
+
+#EXTINF:-1 tvg-id="TV9.my@SD" tvg-name="TV9" group-title="Malaysia",TV9
+https://tonton-live-switch-ssar.akamaized.net/stream-tv9/master.m3u8?bpkio_serviceid=6c0958d82a830a02ca0936d9cfab8311
+
+#EXTINF:-1 tvg-id="AwesomeTV.my@SD" tvg-name="Awesome TV" group-title="Malaysia",Awesome TV
+https://488b9e074624.ap-south-1.playback.live-video.net/api/video/v1/ap-south-1.533267421985.channel.B7bB1wHJRCnw.m3u8
+
+#EXTINF:-1 tvg-id="BeritaRTM.my@SD" tvg-name="Berita RTM" group-title="Malaysia",Berita RTM
+#EXTVLCOPT:http-referrer=https://rtm-player.glueapi.io/
+https://d25tgymtnqzu8s.cloudfront.net/smil:berita/playlist.m3u8?id=5
+
+#EXTINF:-1 tvg-id="Okey.my@SD" tvg-name="Okey" group-title="Malaysia",Okey
+#EXTVLCOPT:http-referrer=https://rtm-player.glueapi.io/
+https://d25tgymtnqzu8s.cloudfront.net/smil:okey/playlist.m3u8?id=3
+
+#EXTINF:-1 tvg-id="RTMASEAN.my@SD" tvg-name="RTM ASEAN" group-title="Malaysia",RTM ASEAN
+https://d25tgymtnqzu8s.cloudfront.net/event/smil:event1/chunklist_b2596000_slENG.m3u8
+
+#EXTINF:-1 tvg-id="SukanRTM.my@SD" tvg-name="Sukan RTM" group-title="Malaysia",Sukan RTM
+#EXTVLCOPT:http-referrer=https://rtm-player.glueapi.io/
+https://d25tgymtnqzu8s.cloudfront.net/smil:sukan/manifest.mpd
+
+#EXTINF:-1 tvg-id="TV1.my@SD" tvg-name="TV1" group-title="Malaysia",TV1
+#EXTVLCOPT:http-referrer=https://rtm-player.glueapi.io/
+https://d25tgymtnqzu8s.cloudfront.net/smil:tv1/playlist.m3u8?id=1
+
+#EXTINF:-1 tvg-id="TV2.my@SD" tvg-name="TV2" group-title="Malaysia",TV2
+#EXTVLCOPT:http-referrer=https://rtm-player.glueapi.io/
+https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/playlist.m3u8?id=2
+
+#EXTINF:-1 tvg-id="TV6.my@SD" tvg-name="TV6" group-title="Malaysia",TV6
+#EXTVLCOPT:http-referrer=https://rtm-player.glueapi.io/
+https://d25tgymtnqzu8s.cloudfront.net/smil:tv6/playlist.m3u8?id=6
+
+#EXTINF:-1 tvg-id="TVIKIM.my@SD" tvg-name="TVIKIM" group-title="Malaysia",TVIKIM
+https://edge-sg1.vediostream.com/abr/tvikim/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MaahTV.my@SD" tvg-name="Maah TV" group-title="Malaysia",Maah TV
+https://hls.maahtv.live/hls/stream.m3u8
